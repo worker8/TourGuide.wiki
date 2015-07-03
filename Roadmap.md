@@ -1,19 +1,19 @@
 # Feature:
 ## TourGuide Class itself:
-- Able to use one instance of TourGuide throughout a Tour. So that we can do: 
-    mTutorialHandler = TourGuide.init(this).with(TourGuide.Technique.Click)
+- Able to use one instance of TourGuide throughout a Tour. So that we can do:
+
+        mTutorialHandler = TourGuide.init(this).with(TourGuide.Technique.Click)
                 .setPointer(pointer)
                 .setToolTip(toolTip)
                 .setOverlay(null)
                 .playOn(button);
-   button.setOnClickListener(new View.OnClickListener(){
+        button.setOnClickListener(new View.OnClickListener(){
             @Override
             public void onClick(View view) {
                 mTutorialHandler.cleanUp();
-                mTutorialHandler.playOn(button2);
+                mTutorialHandler.playOn(button2); // It is currently buggy to do this, using another instance of TourGuide is the correct way now
             }
         });
-  This is currently buggy.
 
 ## Overlay Feature:
 - Overlay: Add reveal effect for the circle overlay, reference project: https://github.com/itzikBraun/TutorialView
