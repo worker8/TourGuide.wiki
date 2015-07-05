@@ -37,7 +37,5 @@ restriction on how the tooltip should look like
 - Check for memory leak with Canary: https://github.com/square/leakcanary
 
 # Todo:
-- Figure out minSDK that can work with TourGuide
 - Compile example app as release build to be submitted to google playstore
 - Promote snapshot into release build into maven
-- Add example to show multiple ToolTip without Overlay
