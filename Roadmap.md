@@ -14,6 +14,7 @@
                 mTutorialHandler.playOn(button2); // It is currently buggy to do this, using another instance of TourGuide is the correct way now
             }
         });
+- `TourGuide.isFirstTimeUser()` and `TourGuide.setFirstTimeUser(boolean)`: https://github.com/worker8/TourGuide/issues/1
 
 ## Overlay Features:
 - Overlay: Add reveal effect for the circle overlay, reference project: https://github.com/itzikBraun/TutorialView
