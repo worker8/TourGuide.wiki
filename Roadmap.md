@@ -19,6 +19,7 @@
 ## Overlay Features:
 - Overlay: Add reveal effect for the circle overlay, reference project: https://github.com/itzikBraun/TutorialView
 - Overlay: Add an optional/customizable dismiss button on an Overlay
+- Overlay: for long press gesture, when finger is held down, show a timer that is counting down, so users have a visual feedback saying that "this button is responding, you just need to hold it longer"
 
 ## ToolTip Features:
 - ToolTip: Make ToolTip accept custom layout, for example:
