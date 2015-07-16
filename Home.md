@@ -1,1 +1,3 @@
 Welcome to the TourGuide wiki!
+
+[Roadmap](https://github.com/worker8/TourGuide/wiki/Roadmap) is here.
