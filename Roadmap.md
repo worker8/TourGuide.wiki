@@ -36,7 +36,7 @@ restriction on how the tooltip should look like
 
 # Stability
 - Add some tests
-- Check for memory leak with Canary: https://github.com/square/leakcanary
+- Figure out how to use test to automate memory leak checking (currently it's done manually by checking MemoryLeakTestActivity)
 
 # Todo:
 - Compile example app as release build to be submitted to google playstore
