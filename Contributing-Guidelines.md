@@ -11,7 +11,7 @@ Prefix your Git message with [FEATURE], [BUGFIX], [CHORE], [DOC], [REFACTOR], [E
 - [REFACTOR]: Clean up unused code, or refactoring.
 - [EXAMPLE]: When an example activity is added to showcase a TourGuide feature.
 
-Refer to [1.WHY]() for the reason behind this.
+Refer to [1.WHY](https://github.com/worker8/TourGuide/wiki/Contributing-Guidelines#1-git-message-guide) for the reason behind this.
 
 # 1.WHY Versions, Features, Fixes, It's confusing...
 As this project gets more features and bug fixes, I realized that users can get easily confused which version of TourGuide has which features and bug fixes. Maintaining a CHANGELOG is a way to solve this problem, but it's time consuming to write it, and it is error prone while writing a CHANGELOG, e.g. something might be missed out. Thus, I thought of a solution to this. Write a better Git message. This way, users of TourGuide can git clone the repo and get a clear picture of which version has which features/fixes.
