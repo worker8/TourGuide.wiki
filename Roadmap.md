@@ -1,19 +1,5 @@
 # Future Features:
 ## TourGuide Class itself:
-- Able to use one instance of TourGuide throughout a Tour. So that we can do:
-
-        mTutorialHandler = TourGuide.init(this).with(TourGuide.Technique.Click)
-                .setPointer(pointer)
-                .setToolTip(toolTip)
-                .setOverlay(null)
-                .playOn(button);
-        button.setOnClickListener(new View.OnClickListener(){
-            @Override
-            public void onClick(View view) {
-                mTutorialHandler.cleanUp();
-                mTutorialHandler.playOn(button2); // It is currently buggy to do this, using another instance of TourGuide is the correct way now
-            }
-        });
 - `TourGuide.isFirstTimeUser()` and `TourGuide.setFirstTimeUser(boolean)`: https://github.com/worker8/TourGuide/issues/1
 
 ## Overlay Features:
