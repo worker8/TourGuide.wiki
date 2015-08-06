@@ -10,6 +10,7 @@ Prefix your Git message with [FEATURE], [BUGFIX], [CHORE], [DOC], [REFACTOR], [E
 - [DOC]: Improve the documentation or correcting an error in the documentation.
 - [REFACTOR]: Clean up unused code, or refactoring.
 - [EXAMPLE]: When an example activity is added to showcase a TourGuide feature.
+- [TEST]: When test is added/edited.
 
 Refer to [1.WHY](https://github.com/worker8/TourGuide/wiki/Contributing-Guidelines#1-git-message-guide) for the reason behind this.
 
