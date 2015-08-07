@@ -8,7 +8,7 @@ Prefix your Git message with [FEATURE], [BUGFIX], [CHORE], [DOC], [REFACTOR], [E
 - [BUGFIX]: When a bug is fixed
 - [CHORE]: Task that doesn't fall into other category and doesn't involve coding.
 - [DOC]: Improve the documentation or correcting an error in the documentation.
-- [REFACTOR]: Clean up unused code, or refactoring.
+- [REFACTOR]: Clean up unused code / refactoring / add or edit comments.
 - [EXAMPLE]: When an example activity is added to showcase a TourGuide feature.
 - [TEST]: When test is added/edited.
 
