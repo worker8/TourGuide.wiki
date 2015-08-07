@@ -7,6 +7,7 @@
 - Overlay: Add an optional/customizable dismiss button on an Overlay
 - Overlay: for long press gesture, when finger is held down, show a timer that is counting down, so users have a visual feedback saying that "this button is responding, you just need to hold it longer"
 - Overlay: make the size of the hole as a parameter that is adjustable, requested in [this issue](https://github.com/worker8/TourGuide/issues/6)
+- Overlay: (Good to have) make the position of the hole adjustable, for example, shifting 10dp to the right, requested in [this issue](https://github.com/worker8/TourGuide/issues/6)
 
 ## ToolTip Features:
 - ToolTip: Make ToolTip accept custom layout, for example:
