@@ -14,7 +14,7 @@
   toolTip.setCustomToolTipLayout(R.layout.sample_layout), so user will have no
 restriction on how the tooltip should look like
 - ToolTip: add little arrow pointing to targetted button
-- ToolTip: add adjustable ToolTip offset, so users can fine tune the position of ToolTip relative to the targeted button
+- ToolTip: add adjustable ToolTip offset, so users can fine tune the position of ToolTip relative to the targeted button, requested in [this issue](https://github.com/worker8/TourGuide/issues/36)
 
 ## Pointer Features:
 - Pointer: animate shadow to give an illusion of elevation, when button is big (high elevation), shadow should be big and faded, when button is smaller (low elevation), shadow should be small and darken. Reference: http://i.imgur.com/pEevcJ5.png
