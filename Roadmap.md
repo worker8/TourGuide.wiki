@@ -1,6 +1,13 @@
 # Future Features:
-## TourGuide Class itself:
+## What's currently under development?
+- [UNDER DEVELOPMENT] Make TourGuide work with Dialog
+- [UNDER DEVELOPMENT] Make tourGuide work with Navigational Drawer
+> ETA: 1 October 2015
+
+## TourGuide Class itself / General:
 - `TourGuide.isFirstTimeUser()` and `TourGuide.setFirstTimeUser(boolean)`: https://github.com/worker8/TourGuide/issues/1
+- [UNDER DEVELOPMENT] Make TourGuide work with Dialog
+- [UNDER DEVELOPMENT] Make tourGuide work with Navigational Drawer
 
 ## Overlay Features:
 - Overlay: Add reveal effect for the circle overlay, reference project: https://github.com/itzikBraun/TutorialView
@@ -29,5 +36,5 @@ restriction on how the tooltip should look like
 - Figure out how to use test to automate memory leak checking (currently it's done manually by checking MemoryLeakTestActivity)
 
 # Todo:
-- Compile example app as release build to be submitted to google playstore
-- Promote snapshot into release build into maven
+- Promote snapshot into release build into maven (when it's stable enough)
+
