@@ -4,13 +4,17 @@ First of all thanks for your interest in contributing!
 # 1. Git Message Guide
 Prefix your Git message with [FEATURE], [BUGFIX], [CHORE], [DOC], [REFACTOR], [EXAMPLE]. Here are some explanation:
 
+Directly affect TourGuide library:
 - [FEATURE]: When a new feature is added to the library
 - [BUGFIX]: When a bug is fixed
+- [REFACTOR]: Clean up unused code / refactoring / add or edit comments.
+
+No direct impact on TourGuide library:
+- [EXAMPLE]: When an example activity is added to showcase a TourGuide feature.
 - [CHORE]: Task that doesn't fall into other category and doesn't involve coding.
 - [DOC]: Improve the documentation or correcting an error in the documentation.
-- [REFACTOR]: Clean up unused code / refactoring / add or edit comments.
-- [EXAMPLE]: When an example activity is added to showcase a TourGuide feature.
 - [TEST]: When test is added/edited.
+- [TOOLS]: Improve workflow, building script, etc.
 
 Refer to [1.WHY](https://github.com/worker8/TourGuide/wiki/Contributing-Guidelines#1-git-message-guide) for the reason behind this.
 
