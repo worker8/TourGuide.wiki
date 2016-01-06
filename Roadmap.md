@@ -1,6 +1,6 @@
 # Future Features:
 ## What's currently under development?
-> ETA: 1 October 2015 (not guaranteed, I'll try to do it!)
+> ETA: 1 Feb 2016 (not guaranteed, I'll try to do it!)
 
 - [UNDER DEVELOPMENT] Make TourGuide work with Dialog
 - [UNDER DEVELOPMENT] Make tourGuide work with Navigational Drawer
