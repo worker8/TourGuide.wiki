@@ -1,3 +1,6 @@
+# Code quality
+- TourGuide should be kotlin'ize
+
 # Future Features:
 
 - [UNDER DEVELOPMENT] Make TourGuide work with Dialog
