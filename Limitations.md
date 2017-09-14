@@ -6,3 +6,4 @@ As TourGuide is still a relatively new library, it's lacking a bunch of features
 4. TourGuide does not support rtl
 5. TourGuide does not work well with ScrollView nor RecyclerView
 6. :palm_tree:  Add more! :palm_tree: 
+7. Unable to scroll page as i go sequential.
